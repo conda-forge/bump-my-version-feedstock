@@ -1,5 +1,5 @@
 {% set name = "bump-my-version" %}
-{% set version = "1.8.7" %}
+{% set version = "1.8.8" %}
 {% set build_number = 0 %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: eccdf7b3011c61a465ef7b3d6863131a588ce8eca472747213c2cc13800a3e85
+  sha256: de201b3a0e65c0c9d9b147f27169b9241d011976e52af1a5a042099911a8a9e3
 
 build:
   number: {{ build_number }}
