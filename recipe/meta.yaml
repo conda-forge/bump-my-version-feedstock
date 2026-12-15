@@ -1,6 +1,6 @@
 {% set name = "bump-my-version" %}
 {% set version = "1.8.8" %}
-{% set build_number = 0 %}
+{% set build_number = 1 %}
 
 package:
   name: {{ name|lower }}
@@ -24,7 +24,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - click <8.4
+    - click !=8.4.0
     - httpx2
     - pydantic >=2.0.0
     - pydantic-settings
